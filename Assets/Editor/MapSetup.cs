@@ -1,4 +1,5 @@
 using System.Collections.Generic;
+using Unity.Cinemachine;
 using UnityEditor;
 using UnityEditor.SceneManagement;
 using UnityEngine;
@@ -266,5 +267,62 @@ public static class MapSetup
         sr.sprite = sprite;
         sr.sortingLayerName = "Default";
         sr.sortingOrder = 50;
+    }
+
+    [MenuItem("Tools/Fix Camera Bounds")]
+    public static void SetupCameraConfiner()
+    {
+        GameObject groundObj = GameObject.Find("ForestGround");
+        if (groundObj == null || !groundObj.TryGetComponent(out SpriteRenderer groundSr))
+        {
+            Debug.LogError("[MapSetup] ForestGround not found!");
+            return;
+        }
+
+        Bounds b = groundSr.bounds;
+        GameObject boundsObj = GameObject.Find("CameraBounds");
+        if (boundsObj == null)
+        {
+            boundsObj = new GameObject("CameraBounds");
+            Transform forestMap = groundObj.transform.parent;
+            if (forestMap != null) boundsObj.transform.SetParent(forestMap, false);
+        }
+
+        boundsObj.transform.position = Vector3.zero;
+        boundsObj.transform.rotation = Quaternion.identity;
+        boundsObj.transform.localScale = Vector3.one;
+        int ignoreRaycastLayer = LayerMask.NameToLayer("Ignore Raycast");
+        if (ignoreRaycastLayer >= 0) boundsObj.layer = ignoreRaycastLayer;
+
+        PolygonCollider2D poly = boundsObj.GetComponent<PolygonCollider2D>();
+        if (poly == null) poly = boundsObj.AddComponent<PolygonCollider2D>();
+        poly.isTrigger = true;
+        poly.points = new Vector2[]
+        {
+            new Vector2(b.min.x, b.min.y),
+            new Vector2(b.max.x, b.min.y),
+            new Vector2(b.max.x, b.max.y),
+            new Vector2(b.min.x, b.max.y)
+        };
+
+        CinemachineCamera cmCam = Object.FindAnyObjectByType<CinemachineCamera>();
+        if (cmCam != null)
+        {
+            var lens = cmCam.Lens;
+            lens.OrthographicSize = 4.2f;
+            cmCam.Lens = lens;
+
+            CinemachineConfiner2D confiner = cmCam.GetComponent<CinemachineConfiner2D>();
+            if (confiner == null) confiner = cmCam.gameObject.AddComponent<CinemachineConfiner2D>();
+            confiner.BoundingShape2D = poly;
+            confiner.Damping = 0f;
+            confiner.InvalidateBoundingShapeCache();
+            EditorUtility.SetDirty(cmCam.gameObject);
+        }
+
+        var scene = EditorSceneManager.GetActiveScene();
+        EditorSceneManager.MarkSceneDirty(scene);
+        EditorSceneManager.SaveScene(scene);
+        Debug.Log($"[MapSetup] CameraBounds & CinemachineConfiner2D configured to {b.min} -> {b.max}, OrthoSize=4.2");
     }
 }

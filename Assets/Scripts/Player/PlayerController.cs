@@ -32,6 +32,12 @@ public class PlayerController : MonoBehaviour
 
     private void Update()
     {
+        if (Time.timeScale == 0f)
+        {
+            movement = Vector2.zero;
+            return;
+        }
+
         movement = playerControls.Movement.Move.ReadValue<Vector2>();
         if (movement.sqrMagnitude > 1f) movement.Normalize();
         myAnimator.SetFloat("moveX", movement.x);
@@ -40,6 +46,8 @@ public class PlayerController : MonoBehaviour
 
     private void FixedUpdate()
     {
+        if (Time.timeScale == 0f) return;
+
         AdjustPlayerFacingDirection();
         if (!dashLocked) rb.MovePosition(rb.position + movement * (moveSpeed * Time.fixedDeltaTime));
     }

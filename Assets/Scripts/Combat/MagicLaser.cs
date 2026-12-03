@@ -45,6 +45,7 @@ public class MagicLaser : MonoBehaviour
     private void OnTriggerStay2D(Collider2D other)
     {
         if (other.isTrigger) return;
+        if (other.GetComponentInParent<PlayerHealth>() != null || other.GetComponentInParent<PlayerController>() != null) return;
 
         // Stop growing if the laser hits a wall
         if (other.GetComponent<Indestructible>())

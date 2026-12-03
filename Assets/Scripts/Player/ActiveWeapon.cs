@@ -1,5 +1,6 @@
 using System.Collections;
 using UnityEngine;
+using UnityEngine.EventSystems;
 
 /// <summary>
 /// Singleton that sits on a child GameObject called "ActiveWeapon" under Player.
@@ -36,8 +37,12 @@ public class ActiveWeapon : MonoBehaviour
 
     private void Update()
     {
+        if (Time.timeScale == 0f) return;
+
         if (attackButtonDown && !isAttacking && CurrentActiveWeapon != null)
         {
+            if (EventSystem.current != null && EventSystem.current.IsPointerOverGameObject()) return;
+
             AttackCooldown();
             (CurrentActiveWeapon as IWeapon)?.Attack();
         }

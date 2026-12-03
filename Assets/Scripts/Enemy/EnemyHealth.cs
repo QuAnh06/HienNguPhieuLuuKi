@@ -1,7 +1,10 @@
+using System;
 using UnityEngine;
 
 public class EnemyHealth : MonoBehaviour, IDamageable
 {
+    public static event Action OnAnyEnemyDied;
+
     [SerializeField] private int maxHealth = 3;
     [SerializeField] private float knockbackThrust = 10f;
 
@@ -13,6 +16,7 @@ public class EnemyHealth : MonoBehaviour, IDamageable
     private Rigidbody2D rb;
 
     public int CurrentHealth => currentHealth;
+    public bool IsDead => currentHealth <= 0;
 
     private void Awake()
     {
@@ -51,6 +55,7 @@ public class EnemyHealth : MonoBehaviour, IDamageable
         if (ai != null) ai.OnDeath();
 
         GetComponent<PickupSpawner>()?.DropItems();
+        OnAnyEnemyDied?.Invoke();
 
         // Destroy gameobject after death animation completes
         Destroy(gameObject, 1.3f);

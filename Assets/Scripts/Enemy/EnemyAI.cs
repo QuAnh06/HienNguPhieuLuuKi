@@ -91,7 +91,7 @@ public class EnemyAI : MonoBehaviour
     {
         canAttack = false;
         if (enemyCombat != null) enemyCombat.Attack();
-        if (animator != null) animator.SetTrigger("Attack");
+        if (animator != null && animator.runtimeAnimatorController != null) animator.SetTrigger("Attack");
 
         yield return new WaitForSeconds(attackCooldown);
         canAttack = true;
@@ -106,7 +106,7 @@ public class EnemyAI : MonoBehaviour
 
     private void UpdateAnimation(bool moving)
     {
-        if (animator != null) animator.SetBool("isWalking", moving);
+        if (animator != null && animator.runtimeAnimatorController != null) animator.SetBool("isWalking", moving);
     }
 
     public void OnHurt()

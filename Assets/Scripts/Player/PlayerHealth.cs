@@ -23,6 +23,7 @@ public class PlayerHealth : MonoBehaviour, IDamageable
     public bool IsDead => isDead;
 
     public event Action<int, int> OnHealthChanged;
+    public event Action OnPlayerDied;
 
     private void Awake()
     {
@@ -102,9 +103,17 @@ public class PlayerHealth : MonoBehaviour, IDamageable
         SpriteRenderer sr = GetComponent<SpriteRenderer>();
         if (sr != null) sr.enabled = false;
 
-        yield return new WaitForSeconds(1.2f);
+        yield return new WaitForSeconds(0.5f);
 
-        SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
+        if (OnPlayerDied != null)
+        {
+            OnPlayerDied.Invoke();
+        }
+        else
+        {
+            yield return new WaitForSeconds(0.7f);
+            SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
+        }
     }
 
     public void HealPlayer(int amount = 1)
