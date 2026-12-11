@@ -16,8 +16,9 @@ Một tựa game nhập vai hành động góc nhìn từ trên xuống (**2D To
 ---
 
 ## 🌲 Cốt truyện & Bối cảnh (Story & Setting)
+Khỏi đầu với 3 vũ khí trên tay, cậu sẽ phải xoay sở dùng nó để bảo vệ chính mình khỏi quái vật và tìm cách thoát khỏi nơi này, hành trình nhân vật bắt đầu từ đây
 
-Người chơi sẽ phải phải quan sát sơ hở của kẻ thù và thực hiện những pha lướt để né và tấng công kẻ thù để giữ lại cái mạng, tuy vậy có những kẻ thù mà người chơi phải khó khăn khi đối đầu.
+Người chơi sẽ phải phải quan sát sơ hở của kẻ thù và thực hiện những pha lướt để né và tấng công quái vật để giữ lại cái mạng, tuy vậy có những kẻ thù mà người chơi phải khó khăn khi đối đầu.
 
 ### Lối chơi (Gameplay)
 - **Hành động thời gian thực (Real-time Action):** Không có lượt đánh chờ đợi — mọi pha vung kiếm, né đòn và phản công đều diễn ra liên tục, đòi hỏi sự nhạy bén và căn thời điểm chuẩn xác.
