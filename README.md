@@ -17,8 +17,6 @@ Một tựa game nhập vai hành động góc nhìn từ trên xuống (**2D To
 
 ## 🌲 Cốt truyện & Bối cảnh (Story & Setting)
 
-Khởi đầu với cái đầu rỗng tuếch cùng đôi chân chạy trốn nhanh hơn cả tốc độ ánh sáng, Hiển buộc phải học cách sử dụng thanh kiếm trên tay — dù với tư duy của cậu ta, việc phân biệt **cán kiếm** với **lưỡi kiếm** đã là một thành tựu khoa học vĩ đại. 
-
 Người chơi sẽ phải phải quan sát sơ hở của kẻ thù và thực hiện những pha lướt để né và tấng công kẻ thù để giữ lại cái mạng, tuy vậy có những kẻ thù mà người chơi phải khó khăn khi đối đầu.
 
 ### Lối chơi (Gameplay)
