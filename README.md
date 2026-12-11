@@ -1,11 +1,12 @@
 # 🗡️ Forest Quest
+---
+## 📖 Tổng quan trò chơi
 
-Một tựa game nhập vai hành động góc nhìn từ trên xuống (**2D Top-Down Action RPG**) được phát triển bằng **Unity 6 (`6000.6.9f1`)**. Game kết hợp lối chơi chiến đấu thời gian thực tốc độ cao, hệ thống vũ khí cận chiến sắc bén và hành trình sinh tồn đầy thử thách trong thế giới 2.5D sống động.
+Một tựa game nhập vai hành động góc nhìn từ trên xuống (**2D Top-Down Action RPG**) được phát triển bằng **Unity 6 (`6000.6.9f1`)**. Game kết hợp lối chơi chiến đấu thời gian, hệ thống vũ khí cận chiến sắc bén và hành trình sinh tồn đầy thử thách trong thế giới 2D sống động.
 
 ---
 
 # 🗡️ Forest Quest
-
 
 ---
 
@@ -18,14 +19,12 @@ Một tựa game nhập vai hành động góc nhìn từ trên xuống (**2D To
 
 Khởi đầu với cái đầu rỗng tuếch cùng đôi chân chạy trốn nhanh hơn cả tốc độ ánh sáng, Hiển buộc phải học cách sử dụng thanh kiếm trên tay — dù với tư duy của cậu ta, việc phân biệt **cán kiếm** với **lưỡi kiếm** đã là một thành tựu khoa học vĩ đại. 
 
-Người chơi sẽ phải *thay Hiển động não*, quan sát sơ hở của kẻ thù và thực hiện những pha lướt né *"chân nam đá chân chiêu"* nhưng đầy tính nghệ thuật để giữ lại cái mạng quèn. 
-
-Băng qua những *khu rừng âm u nơi ánh nắng còn hiếm hoi hơn cả nếp nhăn trên não Hiển*, bạn sẽ chạm trán bầy **Blue Slime** — những cục thạch màu xanh trông thì vô tri giống hệt nhân vật chính, nhưng lại dư sức *"vả"* cho Hiển tỉnh ngộ mỗi khi cậu ta nổi máu anh hùng rơm.
+Người chơi sẽ phải phải quan sát sơ hở của kẻ thù và thực hiện những pha lướt để né và tấng công kẻ thù để giữ lại cái mạng, tuy vậy có những kẻ thù mà người chơi phải khó khăn khi đối đầu.
 
 ### Lối chơi (Gameplay)
 - **Hành động thời gian thực (Real-time Action):** Không có lượt đánh chờ đợi — mọi pha vung kiếm, né đòn và phản công đều diễn ra liên tục, đòi hỏi sự nhạy bén và căn thời điểm chuẩn xác.
 - **Nhịp độ nhanh & Linh hoạt:** Kết hợp nhuần nhuyễn giữa di chuyển 8 hướng, kỹ năng lướt nhanh (**Dash**) để thoát vòng vây hoặc tiếp cận mục tiêu chớp nhoáng.
-- **Phản hồi chiến đấu (Combat Feel):** Mỗi nhát chém trúng đích đều đi kèm hiệu ứng vệt kiếm (`Slash VFX`), lực đẩy lùi (`Knockback`) và hiệu ứng chớp sáng (`Flash`), mang lại cảm giác va chạm chân thực và đã tay.
+- **Phản hồi chiến đấu (Combat Feel):** Mỗi nhát chém trúng đích đều đi kèm hiệu ứng vệt kiếm, lực đẩy lùi và hiệu ứng chớp sáng mang lại cảm giác va chạm chân thực và đã tay.
 
 ---
 
