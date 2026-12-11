@@ -1,25 +1,17 @@
-# 🗡️ Hiển Ngu Phiêu Lưu Kí
+# 🗡️ Forest Quest
 
 Một tựa game nhập vai hành động góc nhìn từ trên xuống (**2D Top-Down Action RPG**) được phát triển bằng **Unity 6 (`6000.6.9f1`)**. Game kết hợp lối chơi chiến đấu thời gian thực tốc độ cao, hệ thống vũ khí cận chiến sắc bén và hành trình sinh tồn đầy thử thách trong thế giới 2.5D sống động.
 
 ---
 
-# 🗡️ Hiển Ngu Phiêu Lưu Kí
+# 🗡️ Forest Quest
 
-> *"IQ có thể thấp, nhưng độ ngáo phải chạm nóc vũ trụ."*
 
 ---
 
 ## 📖 Giới thiệu trò chơi (About the Game)
 
-**Hiển Ngu Phiêu Lưu Kí** đưa người chơi nhập vai vào **Hiển** — một *"kỳ tài"* trong làng thiếu muối với chỉ số IQ luôn nằm ở mức báo động đỏ, nhưng độ ngáo thì chạm nóc vũ trụ. 
-
-* **Không** siêu năng lực.
-* **Không** hệ thống gian lận.
-* Thứ duy nhất Hiển sở hữu là khuôn mặt đậm chất **"ngáo ngơ"** đến mức quái vật nhìn cũng phải ngỡ ngàng bật ngửa vì tưởng đồng loại. 
-
-Vô tình bị ném vào vùng đất đầy rẫy sinh vật biến dị, hành trình của Hiển thực chất là một chuỗi tai nạn nghề nghiệp nối tiếp nhau, nơi cậu ta phải gồng mình gánh còng lưng... sự ngốc nghếch của chính bản thân để không bị tiễn đi *"đăng xuất"* sớm.
-
+**Forest Quest** đưa người chơi nhập vai vào nhân vật — một nông dân trong làng, vô tình bị ném vào vùng đất đầy rẫy sinh vật biến dị, hành trình của nhân vật là tìm cách thoát khỏi nơi nguy hiểm này, cậu ta phải gồng mình chống lại quái vật để có thể sống sót
 ---
 
 ## 🌲 Cốt truyện & Bối cảnh (Story & Setting)
