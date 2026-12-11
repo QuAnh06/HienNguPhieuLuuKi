@@ -12,7 +12,7 @@ Một tựa game nhập vai hành động góc nhìn từ trên xuống (**2D To
 
 ## 📖 Giới thiệu trò chơi (About the Game)
 
-**Forest Quest** đưa người chơi nhập vai vào nhân vật — một nông dân trong làng, vô tình bị ném vào vùng đất đầy rẫy sinh vật biến dị, hành trình của nhân vật là tìm cách thoát khỏi nơi nguy hiểm này, cậu ta phải gồng mình chống lại quái vật để có thể sống sót
+**Forest Quest** đưa người chơi nhập vai vào nhân vật — một nông dân trong làng, vô tình bị ném vào vùng đất đầy rẫy sinh vật biến dị, hành trình của nhân vật là tìm cách thoát khỏi nơi nguy hiểm này, cậu ta phải gồng mình chống lại quái vật để có thể sống sót và tìm đường trở về nơi mình đã từng sống
 ---
 
 ## 🌲 Cốt truyện & Bối cảnh (Story & Setting)
